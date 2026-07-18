@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body {
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: rgb(243, 212, 17);
+    font-size: 3rem;
+}
+h1:hover{
+    cursor: pointer;
+    border: 3px solid red;
+}
+
